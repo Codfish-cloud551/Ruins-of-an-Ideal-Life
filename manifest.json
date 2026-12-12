@@ -1,0 +1,114 @@
+{
+  "assets": [
+    {
+      "id": "calibration-form",
+      "file": "calibration.glb",
+      "category": "校准体",
+      "dimensions": [
+        1.3,
+        0.75,
+        0.52
+      ],
+      "position": [
+        -0.9,
+        0,
+        0.75
+      ],
+      "rotationDegrees": [
+        0,
+        -18,
+        0
+      ],
+      "sourceRotationDegrees": [
+        0,
+        0,
+        90
+      ],
+      "anchor": {
+        "type": "floor"
+      },
+      "variation": {
+        "min": 0.5,
+        "max": 1.75,
+        "initial": 1
+      },
+      "material": {
+        "expected": "explicit"
+      }
+    },
+    {
+      "id": "surface-form",
+      "file": "calibration.glb",
+      "category": "台面试件",
+      "dimensions": [
+        0.48,
+        0.48,
+        0.48
+      ],
+      "position": [
+        1.55,
+        0,
+        0
+      ],
+      "rotationDegrees": [
+        0,
+        20,
+        0
+      ],
+      "sourceRotationDegrees": [
+        0,
+        0,
+        90
+      ],
+      "anchor": {
+        "type": "surface",
+        "surfaceId": "plinth"
+      },
+      "variation": {
+        "min": 0.5,
+        "max": 1.6,
+        "initial": 1
+      },
+      "material": {
+        "expected": "explicit"
+      }
+    },
+    {
+      "id": "missing-model",
+      "file": "intentional-missing.glb",
+      "category": "失败替代",
+      "dimensions": [
+        0.7,
+        0.85,
+        0.65
+      ],
+      "position": [
+        0.45,
+        0,
+        1.95
+      ],
+      "rotationDegrees": [
+        0,
+        20,
+        0
+      ],
+      "sourceRotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "anchor": {
+        "type": "floor"
+      },
+      "variation": {
+        "min": 0.5,
+        "max": 1.5,
+        "initial": 1
+      },
+      "material": {
+        "expected": "explicit"
+      },
+      "fixture": "missing-file"
+    }
+  ]
+}

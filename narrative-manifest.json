@@ -1,0 +1,148 @@
+{
+  "assets": [
+    {
+      "id": "ideal-object-a",
+      "file": "guitar.glb",
+      "category": "理想物件 · 吉他",
+      "dimensions": [
+        1.42,
+        0.77,
+        0.6
+      ],
+      "position": [
+        -1.6,
+        0,
+        -1
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "sourceRotationDegrees": [
+        18,
+        0,
+        90
+      ],
+      "anchor": {
+        "type": "floor"
+      },
+      "variation": {
+        "min": 0.4,
+        "max": 3.75,
+        "initial": 1
+      },
+      "material": {
+        "expected": "textured"
+      }
+    },
+    {
+      "id": "ideal-object-b",
+      "file": "coffeemachine.glb",
+      "category": "理想物件 · 咖啡机",
+      "dimensions": [
+        0.63,
+        1.12,
+        0.66
+      ],
+      "position": [
+        -0.3,
+        0,
+        -1.26
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "sourceRotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "anchor": {
+        "type": "floor"
+      },
+      "variation": {
+        "min": 0.4,
+        "max": 3.75,
+        "initial": 1
+      },
+      "material": {
+        "expected": "textured"
+      }
+    },
+    {
+      "id": "ideal-object-c",
+      "file": "jianshenhuan.glb",
+      "category": "理想物件 · 健身环",
+      "dimensions": [
+        0.62,
+        0.67,
+        0.4
+      ],
+      "position": [
+        0.75,
+        0,
+        1.04
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "sourceRotationDegrees": [
+        -12,
+        20,
+        0
+      ],
+      "anchor": {
+        "type": "floor"
+      },
+      "variation": {
+        "min": 0.4,
+        "max": 3.75,
+        "initial": 1
+      },
+      "material": {
+        "expected": "textured"
+      }
+    },
+    {
+      "id": "daily-object",
+      "file": "bed.glb",
+      "category": "日常物件 · 双人床",
+      "dimensions": [
+        1.65,
+        0.89,
+        1.9
+      ],
+      "position": [
+        -1.6,
+        0,
+        1.2
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "sourceRotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "anchor": {
+        "type": "floor"
+      },
+      "variation": {
+        "min": 0.4,
+        "max": 3.75,
+        "initial": 1
+      },
+      "material": {
+        "expected": "textured"
+      }
+    }
+  ]
+}

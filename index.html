@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>RUINS OF AN IDEAL LIFE · 理想生活遗址</title>
+  <meta name="ruins-release" content="v1.6.5-shadow">
+  <meta name="description" content="The future has yet to happen, yet it already occupies space. 未来尚未发生，却已经拥有了体积。">
+  <script type="module" crossorigin src="./index-RPKMG0Jd.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-DG38Edeu.css">
+</head>
+<body>
+  <header>
+    <div><h1>RUINS OF AN IDEAL LIFE</h1><p>The Archaeology of an Unlived Future</p></div>
+    <div class="header-actions"><button id="reset-view" type="button">复位视角</button></div>
+  </header>
+  <main>
+    <section id="viewport" aria-label="理想生活遗址">
+      <canvas id="room" aria-label="3D 房间视图"></canvas>
+      <div class="viewport-hint">拖动旋转 · 右键平移 · 滚轮推拉</div>
+      <p id="fatal" role="alert" hidden></p>
+    </section>
+    <aside aria-label="技术调试">
+      <section>
+        <h2>资产</h2>
+        <div id="asset-list"></div>
+        <p id="selection" aria-live="polite">点击场景中的试件，或使用上方列表。</p>
+        <label for="scale">缩放 <output id="scale-value" for="scale">—</output></label>
+        <input id="scale" type="range" step="0.01" disabled>
+        <label class="check"><input id="bounds" type="checkbox" checked>显示选中包围盒</label>
+      </section>
+      <section>
+        <h2>帧与资源</h2>
+        <dl id="metrics"><dt>运行状态</dt><dd>初始化</dd></dl>
+        <button id="pause" type="button" aria-pressed="false">暂停时间</button>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>
